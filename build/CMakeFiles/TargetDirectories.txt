@@ -1,0 +1,3 @@
+C:/transpiler/build/CMakeFiles/cppshim.dir
+C:/transpiler/build/CMakeFiles/ALL_BUILD.dir
+C:/transpiler/build/CMakeFiles/ZERO_CHECK.dir
